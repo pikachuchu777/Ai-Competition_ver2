@@ -87,4 +87,4 @@ submission.csv
 ```
 
 ## 📊 Results
-- F1 Score ~ ???
+- F1 Score ~ 70
